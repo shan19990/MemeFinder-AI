@@ -1,0 +1,16 @@
+# MemeFinder AI - dependencies
+
+# --- Core UI ---
+streamlit>=1.32.0
+
+# --- Image handling ---
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# --- AI backend (real semantic matching) ---
+open_clip_torch>=2.24.0
+torch>=2.1.0
+
+# --- Optional: large-scale vector index (not required for ~1k memes) ---
+# faiss-cpu>=1.8.0
